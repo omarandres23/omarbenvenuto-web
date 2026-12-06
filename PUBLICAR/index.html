@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Benvenuto · Domina el inglés que necesitas</title>
+  <meta name="description" content="Aprende el inglés que tu meta necesita: clases 1 a 1, cursos por objetivo (negocios, viajes, preparación DET) y un sistema construido a tu medida. Para todos los niveles.">
+  <meta name="theme-color" content="#0f0b1e">
+
+  <!-- Íconos (OB en Coolvetica) -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/iconos/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Vista previa al compartir el link (WhatsApp, Instagram, Facebook, X).
+       Si el sitio cambia de dirección, actualizar SITE_URL en estas 3 líneas. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omar Benvenuto">
+  <meta property="og:title" content="Domina el inglés que necesitas con un sistema construido a medida">
+  <meta property="og:description" content="The Penthouse / The Studio · Clases 1 a 1 y cursos para tu meta. Para todos los niveles.">
+  <meta property="og:url" content="https://omarbenvenuto.com/">
+  <meta property="og:image" content="https://omarbenvenuto.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_LA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://omarbenvenuto.com/assets/og-image.jpg">
+  <link rel="canonical" href="https://omarbenvenuto.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link rel="preconnect" href="https://tally.so">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261205a">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- 1. NAVBAR píldora flotante -->
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top" aria-label="Inicio"></a>
+    <div class="nav-title">
+      <p class="nav-name" data-text="nav.shortTitle"></p>
+      <p class="nav-tag" data-text="nav.tagline"></p>
+    </div>
+    <a class="btn btn-solid btn-nav" href="#oferta" data-text="nav.cta"></a>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. HERO -->
+    <section class="section hero">
+      <div class="container">
+        <h1 class="hero-title" data-text="hero.title"></h1>
+        <p class="hero-sub" data-text="hero.subtitle"></p>
+        <div class="hero-video" id="hero-video"></div>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="#oferta" data-text="hero.ctaPrimary"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TESTIMONIOS EN VIDEO — cilindro 3D -->
+    <section class="section testimonials reveal" aria-labelledby="t-title">
+      <div class="container">
+        <h2 class="section-title" id="t-title" data-text="sections.testimonials.title"></h2>
+        <p class="section-sub" data-text="sections.testimonials.sub"></p>
+      </div>
+      <div class="cyl" id="cyl" tabindex="-1" aria-roledescription="carrusel" data-aria="sections.testimonials.title">
+        <div class="cyl-stage" id="cyl-stage">
+          <div class="cyl-ring" id="cyl-ring"></div>
+        </div>
+        <!-- flechas debajo, a los lados de los puntos: nunca tapan los laterales -->
+        <div class="cyl-controls">
+          <button class="round-btn cyl-arrow cyl-prev" type="button" aria-label="Testimonio anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="cyl-dots" id="cyl-dots"></div>
+          <button class="round-btn cyl-arrow cyl-next" type="button" aria-label="Testimonio siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RESEÑAS — carrusel horizontal -->
+    <section class="section reviews reveal" aria-labelledby="r-title">
+      <div class="container">
+        <h2 class="section-title" id="r-title" data-text="sections.reviews.title"></h2>
+        <p class="section-sub" data-text="sections.reviews.sub"></p>
+        <div class="rv">
+          <button class="round-btn rv-btn rv-prev" type="button" aria-label="Reseña anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="rv-track" id="rv-track" tabindex="0" data-aria="sections.reviews.title"></div>
+          <button class="round-btn rv-btn rv-next" type="button" aria-label="Reseña siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OFERTA / VALUE STACK -->
+    <section class="section offer reveal" id="oferta" aria-labelledby="o-title">
+      <div class="container">
+        <header class="offer-head">
+          <h2 class="section-title" id="o-title" data-text="offer.heading"></h2>
+          <p class="offer-value"><span class="offer-amount" data-text="offer.value"></span> <span data-text="offer.valueSuffix"></span></p>
+          <p class="offer-years" id="offer-years"></p>
+        </header>
+
+        <!-- Caja Penthouse: arriba de la de cursos, separada (no superpuesta) -->
+        <p class="pent-label" id="pent-label"></p>
+        <div class="base-block pent-block">
+          <div class="pent-grid" id="pent-grid"></div>
+        </div>
+
+        <div class="base-block course-block">
+          <div class="course-grid" id="course-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PRECIOS -->
+    <section class="section pricing reveal" aria-labelledby="p-title">
+      <div class="container">
+        <h2 class="section-title pricing-title" id="p-title"><span class="offer-amount" data-text="sections.pricing.value"></span> <span data-text="sections.pricing.suffix"></span></h2>
+        <div class="plans" id="plans"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner" id="footer"></div>
+  </footer>
+
+  <script src="js/data.js?v=20261205a"></script>
+  <script src="js/main.js?v=20261205a"></script>
+</body>
+</html>
